@@ -1,0 +1,140 @@
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .sidebar-logo {
+    padding: 2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .sidebar-logo i {
+    font-size: 2rem;
+    color: #87CEEB;
+  }
+  
+  .sidebar-menu {
+    flex: 1;
+    padding: 1rem 0;
+  }
+  
+  .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0.9rem 1.8rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1.05rem;
+  }
+  
+  .menu-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    padding-left: 2.2rem;
+  }
+  
+  .menu-item.active {
+    background: rgba(135, 206, 235, 0.2);
+    color: #87CEEB;
+    border-left: 4px solid #87CEEB;
+    font-weight: 500;
+  }
+  
+  .menu-item i {
+    font-size: 1.3rem;
+    width: 24px;
+    text-align: center;
+  }
+  
+  .sidebar-bottom {
+    padding: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+  }
+  
+  .user-info strong {
+    color: #87CEEB;
+  }
+  
+  .logout-btn {
+    all: unset;
+    background: #e74c3c;
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .logout-btn:hover {
+    background: #c0392b;
+  }
+
+
+  /* src/components/Layout/Sidebar.css */
+.create-post-sidebar-btn {
+  margin: 20px 16px;
+}
+
+.create-post-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(90deg, #a855f7, #1d9bf0);
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 17px;
+  transition: 0.2s;
+}
+
+.create-post-btn:hover {
+  opacity: 0.9;
+}
+
+.plus-icon {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.btn-text {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .btn-text {
+    display: inline;
+  }
+  .create-post-btn {
+    justify-content: flex-start;
+    padding: 14px 24px;
+  }
+}

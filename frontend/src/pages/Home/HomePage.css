@@ -1,0 +1,39 @@
+.loading {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+    color: #666;
+  }
+  
+  .posts-list {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .skeleton {
+    padding: 1rem;
+    border-radius: 12px;
+    background: #f0f0f0;
+  }
+  
+  .skeleton-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #ddd;
+    margin-bottom: 12px;
+  }
+  
+  .skeleton-line {
+    height: 16px;
+    background: #ddd;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .skeleton-line.short {
+    width: 60%;
+  }

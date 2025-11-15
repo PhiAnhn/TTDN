@@ -1,0 +1,22 @@
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    /* background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); */
+  }
+  
+  .main-content {
+    margin-left: 280px;
+    flex: 1;
+    /* padding: 3rem; */
+    /* color: white; */
+    background-color: rgba(245, 245, 245, 1)
+  }
+  
+  .loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 1.8rem;
+    color: #87CEEB;
+  }
